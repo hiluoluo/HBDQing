@@ -1,104 +1,27 @@
 {
-  "updated": "2026-11-30T00:22:26Z",
+  "updated": "2026-11-30T11:43:18Z",
   "sources": {
     "auth": {
       "label": "新华社早报",
-      "date": "2026-11-30",
-      "tip": "收好十一月所有努力，不问遗憾，满怀期待迎接下一段新旅程",
-      "items": [
-        {
-          "title": "神舟二十三号载人飞船 29 日 23 时 42 分顺利撤离空间站组合体，30 日凌晨在东风着陆场着陆",
-          "url": "https://www.baidu.com/s?wd=%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BD%BD%E4%BA%BA%E9%A3%9E%E8%88%B9%2029%20%E6%97%A5%2023%20%E6%97%B6%2042%20%E5%88%86%E9%A1%BA%E5%88%A9%E6%92%A4%E7%A6%BB%E7%A9%BA%E9%97%B4%E7%AB%99%E7%BB%84%E5%90%88%E4%BD%93%EF%BC%8C30%20%E6%97%A5%E5%87%8C%E6%99%A8%E5%9C%A8%E4%B8%9C%E9%A3%8E%E7%9D%80%E9%99%86%E5%9C%BA%E7%9D%80%E9%99%86",
-          "hot": ""
-        },
-        {
-          "title": "2027 年度国考公共科目笔试举行：270.4 万人参加考试，参考率约为 88.6%",
-          "url": "https://www.baidu.com/s?wd=2027%20%E5%B9%B4%E5%BA%A6%E5%9B%BD%E8%80%83%E5%85%AC%E5%85%B1%E7%A7%91%E7%9B%AE%E7%AC%94%E8%AF%95%E4%B8%BE%E8%A1%8C%EF%BC%9A270.4%20%E4%B8%87%E4%BA%BA%E5%8F%82%E5%8A%A0%E8%80%83%E8%AF%95%EF%BC%8C%E5%8F%82%E8%80%83%E7%8E%87%E7%BA%A6%E4%B8%BA%2088.6%25",
-          "hot": ""
-        },
-        {
-          "title": "全国数学 “学霸榜” 出炉：浙江 26 人夺金，学军中学一对学子双双上榜",
-          "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E6%95%B0%E5%AD%A6%20%E2%80%9C%E5%AD%A6%E9%9C%B8%E6%A6%9C%E2%80%9D%20%E5%87%BA%E7%82%89%EF%BC%9A%E6%B5%99%E6%B1%9F%2026%20%E4%BA%BA%E5%A4%BA%E9%87%91%EF%BC%8C%E5%AD%A6%E5%86%9B%E4%B8%AD%E5%AD%A6%E4%B8%80%E5%AF%B9%E5%AD%A6%E5%AD%90%E5%8F%8C%E5%8F%8C%E4%B8%8A%E6%A6%9C",
-          "hot": ""
-        },
-        {
-          "title": "食品委托生产新规 12 月 1 日起施行：杜绝食品 “贴牌代工” 中的 “甩锅” 行为",
-          "url": "https://www.baidu.com/s?wd=%E9%A3%9F%E5%93%81%E5%A7%94%E6%89%98%E7%94%9F%E4%BA%A7%E6%96%B0%E8%A7%84%2012%20%E6%9C%88%201%20%E6%97%A5%E8%B5%B7%E6%96%BD%E8%A1%8C%EF%BC%9A%E6%9D%9C%E7%BB%9D%E9%A3%9F%E5%93%81%20%E2%80%9C%E8%B4%B4%E7%89%8C%E4%BB%A3%E5%B7%A5%E2%80%9D%20%E4%B8%AD%E7%9A%84%20%E2%80%9C%E7%94%A9%E9%94%85%E2%80%9D%20%E8%A1%8C%E4%B8%BA",
-          "hot": ""
-        },
-        {
-          "title": "融资保证金比例下限从 100% 降低至 80%，30 日起实施，专家称理论上释放约 4000 亿增量资金",
-          "url": "https://www.baidu.com/s?wd=%E8%9E%8D%E8%B5%84%E4%BF%9D%E8%AF%81%E9%87%91%E6%AF%94%E4%BE%8B%E4%B8%8B%E9%99%90%E4%BB%8E%20100%25%20%E9%99%8D%E4%BD%8E%E8%87%B3%2080%25%EF%BC%8C30%20%E6%97%A5%E8%B5%B7%E5%AE%9E%E6%96%BD%EF%BC%8C%E4%B8%93%E5%AE%B6%E7%A7%B0%E7%90%86%E8%AE%BA%E4%B8%8A%E9%87%8A%E6%94%BE%E7%BA%A6%204000%20%E4%BA%BF%E5%A2%9E%E9%87%8F%E8%B5%84%E9%87%91",
-          "hot": ""
-        },
-        {
-          "title": "海南推出 139 元高铁一日票：畅达环岛沿线 25 座车站，不限次数",
-          "url": "https://www.baidu.com/s?wd=%E6%B5%B7%E5%8D%97%E6%8E%A8%E5%87%BA%20139%20%E5%85%83%E9%AB%98%E9%93%81%E4%B8%80%E6%97%A5%E7%A5%A8%EF%BC%9A%E7%95%85%E8%BE%BE%E7%8E%AF%E5%B2%9B%E6%B2%BF%E7%BA%BF%2025%20%E5%BA%A7%E8%BD%A6%E7%AB%99%EF%BC%8C%E4%B8%8D%E9%99%90%E6%AC%A1%E6%95%B0",
-          "hot": ""
-        },
-        {
-          "title": "全球首个乙肝功能性治愈新药在我国获批，患者有望不再终身服药",
-          "url": "https://www.baidu.com/s?wd=%E5%85%A8%E7%90%83%E9%A6%96%E4%B8%AA%E4%B9%99%E8%82%9D%E5%8A%9F%E8%83%BD%E6%80%A7%E6%B2%BB%E6%84%88%E6%96%B0%E8%8D%AF%E5%9C%A8%E6%88%91%E5%9B%BD%E8%8E%B7%E6%89%B9%EF%BC%8C%E6%82%A3%E8%80%85%E6%9C%89%E6%9C%9B%E4%B8%8D%E5%86%8D%E7%BB%88%E8%BA%AB%E6%9C%8D%E8%8D%AF",
-          "hot": ""
-        },
-        {
-          "title": "最强厄尔尼诺搅动全球物价：全球糖价连涨 4 个月，较去年同期高出近 30%",
-          "url": "https://www.baidu.com/s?wd=%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E6%90%85%E5%8A%A8%E5%85%A8%E7%90%83%E7%89%A9%E4%BB%B7%EF%BC%9A%E5%85%A8%E7%90%83%E7%B3%96%E4%BB%B7%E8%BF%9E%E6%B6%A8%204%20%E4%B8%AA%E6%9C%88%EF%BC%8C%E8%BE%83%E5%8E%BB%E5%B9%B4%E5%90%8C%E6%9C%9F%E9%AB%98%E5%87%BA%E8%BF%91%2030%25",
-          "hot": ""
-        },
-        {
-          "title": "新疆油田天然气日产量首次突破 1700 万立方米，创下投产以来历史最高水平",
-          "url": "https://www.baidu.com/s?wd=%E6%96%B0%E7%96%86%E6%B2%B9%E7%94%B0%E5%A4%A9%E7%84%B6%E6%B0%94%E6%97%A5%E4%BA%A7%E9%87%8F%E9%A6%96%E6%AC%A1%E7%AA%81%E7%A0%B4%201700%20%E4%B8%87%E7%AB%8B%E6%96%B9%E7%B1%B3%EF%BC%8C%E5%88%9B%E4%B8%8B%E6%8A%95%E4%BA%A7%E4%BB%A5%E6%9D%A5%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
-          "hot": ""
-        },
-        {
-          "title": "运 20B、空警 - 500A、运油 - 20A 抵达珠海，将亮相中国航展，均为我国自主研制",
-          "url": "https://www.baidu.com/s?wd=%E8%BF%90%2020B%E3%80%81%E7%A9%BA%E8%AD%A6%20-%20500A%E3%80%81%E8%BF%90%E6%B2%B9%20-%2020A%20%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7%EF%BC%8C%E5%B0%86%E4%BA%AE%E7%9B%B8%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%EF%BC%8C%E5%9D%87%E4%B8%BA%E6%88%91%E5%9B%BD%E8%87%AA%E4%B8%BB%E7%A0%94%E5%88%B6",
-          "hot": ""
-        },
-        {
-          "title": "SK 海力士员工人均全年奖金或近 400 万元，三季度公司盈利创历史新高",
-          "url": "https://www.baidu.com/s?wd=SK%20%E6%B5%B7%E5%8A%9B%E5%A3%AB%E5%91%98%E5%B7%A5%E4%BA%BA%E5%9D%87%E5%85%A8%E5%B9%B4%E5%A5%96%E9%87%91%E6%88%96%E8%BF%91%20400%20%E4%B8%87%E5%85%83%EF%BC%8C%E4%B8%89%E5%AD%A3%E5%BA%A6%E5%85%AC%E5%8F%B8%E7%9B%88%E5%88%A9%E5%88%9B%E5%8E%86%E5%8F%B2%E6%96%B0%E9%AB%98",
-          "hot": ""
-        },
-        {
-          "title": "韩国股市剧烈震荡，韩国考虑将股市稳定基金规模扩大至 20 万亿韩元",
-          "url": "https://www.baidu.com/s?wd=%E9%9F%A9%E5%9B%BD%E8%82%A1%E5%B8%82%E5%89%A7%E7%83%88%E9%9C%87%E8%8D%A1%EF%BC%8C%E9%9F%A9%E5%9B%BD%E8%80%83%E8%99%91%E5%B0%86%E8%82%A1%E5%B8%82%E7%A8%B3%E5%AE%9A%E5%9F%BA%E9%87%91%E8%A7%84%E6%A8%A1%E6%89%A9%E5%A4%A7%E8%87%B3%2020%20%E4%B8%87%E4%BA%BF%E9%9F%A9%E5%85%83",
-          "hot": ""
-        },
-        {
-          "title": "马斯克再 “画大饼”：未来 SpaceX 市值将是全球经济规模 100 万倍",
-          "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%86%8D%20%E2%80%9C%E7%94%BB%E5%A4%A7%E9%A5%BC%E2%80%9D%EF%BC%9A%E6%9C%AA%E6%9D%A5%20SpaceX%20%E5%B8%82%E5%80%BC%E5%B0%86%E6%98%AF%E5%85%A8%E7%90%83%E7%BB%8F%E6%B5%8E%E8%A7%84%E6%A8%A1%20100%20%E4%B8%87%E5%80%8D",
-          "hot": ""
-        },
-        {
-          "title": "AI 或已攻破密码学核心难题，专家称全球金融与加密体系或面临冲击",
-          "url": "https://www.baidu.com/s?wd=AI%20%E6%88%96%E5%B7%B2%E6%94%BB%E7%A0%B4%E5%AF%86%E7%A0%81%E5%AD%A6%E6%A0%B8%E5%BF%83%E9%9A%BE%E9%A2%98%EF%BC%8C%E4%B8%93%E5%AE%B6%E7%A7%B0%E5%85%A8%E7%90%83%E9%87%91%E8%9E%8D%E4%B8%8E%E5%8A%A0%E5%AF%86%E4%BD%93%E7%B3%BB%E6%88%96%E9%9D%A2%E4%B8%B4%E5%86%B2%E5%87%BB",
-          "hot": ""
-        },
-        {
-          "title": "乌方表示愿意沿当前战线停火并启动谈判，并称这是乌方作出的 “非常大的妥协”",
-          "url": "https://www.baidu.com/s?wd=%E4%B9%8C%E6%96%B9%E8%A1%A8%E7%A4%BA%E6%84%BF%E6%84%8F%E6%B2%BF%E5%BD%93%E5%89%8D%E6%88%98%E7%BA%BF%E5%81%9C%E7%81%AB%E5%B9%B6%E5%90%AF%E5%8A%A8%E8%B0%88%E5%88%A4%EF%BC%8C%E5%B9%B6%E7%A7%B0%E8%BF%99%E6%98%AF%E4%B9%8C%E6%96%B9%E4%BD%9C%E5%87%BA%E7%9A%84%20%E2%80%9C%E9%9D%9E%E5%B8%B8%E5%A4%A7%E7%9A%84%E5%A6%A5%E5%8D%8F%E2%80%9D",
-          "hot": ""
-        }
-      ]
+      "items": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "weibo": {
       "label": "微博热搜",
       "items": [
         {
-          "title": "巴基斯坦航天员出舱了",
-          "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%E4%BA%86",
+          "title": "一元人民币上66岁贵州女子回应",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%8A66%E5%B2%81%E8%B4%B5%E5%B7%9E%E5%A5%B3%E5%AD%90%E5%9B%9E%E5%BA%94",
           "hot": ""
         },
         {
-          "title": "中国男篮致歉",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%87%B4%E6%AD%89",
+          "title": "巴基斯坦航天员为何只待5天",
+          "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E4%B8%BA%E4%BD%95%E5%8F%AA%E5%BE%855%E5%A4%A9",
           "hot": ""
         },
         {
-          "title": "服务消费上新解锁美好生活新体验",
-          "url": "https://s.weibo.com/weibo?q=%E6%9C%8D%E5%8A%A1%E6%B6%88%E8%B4%B9%E4%B8%8A%E6%96%B0%E8%A7%A3%E9%94%81%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB%E6%96%B0%E4%BD%93%E9%AA%8C",
+          "title": "用高水平法治护航新质生产力发展",
+          "url": "https://s.weibo.com/weibo?q=%E7%94%A8%E9%AB%98%E6%B0%B4%E5%B9%B3%E6%B3%95%E6%B2%BB%E6%8A%A4%E8%88%AA%E6%96%B0%E8%B4%A8%E7%94%9F%E4%BA%A7%E5%8A%9B%E5%8F%91%E5%B1%95",
           "hot": ""
         },
         {
@@ -107,58 +30,58 @@
           "hot": ""
         },
         {
-          "title": "一觉醒来中国航天又一个圆满成功",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%80%E8%A7%89%E9%86%92%E6%9D%A5%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%A4%A9%E5%8F%88%E4%B8%80%E4%B8%AA%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F",
+          "title": "广东接连诞生2个哪吒宝宝",
+          "url": "https://s.weibo.com/weibo?q=%E5%B9%BF%E4%B8%9C%E6%8E%A5%E8%BF%9E%E8%AF%9E%E7%94%9F2%E4%B8%AA%E5%93%AA%E5%90%92%E5%AE%9D%E5%AE%9D",
           "hot": ""
         },
         {
-          "title": "厉娜和何洁谁在说谎",
-          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E5%92%8C%E4%BD%95%E6%B4%81%E8%B0%81%E5%9C%A8%E8%AF%B4%E8%B0%8E",
+          "title": "上迪捡14万戒指事件双方已和解",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E8%BF%AA%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E4%BA%8B%E4%BB%B6%E5%8F%8C%E6%96%B9%E5%B7%B2%E5%92%8C%E8%A7%A3",
           "hot": ""
         },
         {
-          "title": "今年是暖冬前冬冷后冬暖",
-          "url": "https://s.weibo.com/weibo?q=%E4%BB%8A%E5%B9%B4%E6%98%AF%E6%9A%96%E5%86%AC%E5%89%8D%E5%86%AC%E5%86%B7%E5%90%8E%E5%86%AC%E6%9A%96",
+          "title": "经核实迪士尼捡14万戒指非剧本",
+          "url": "https://s.weibo.com/weibo?q=%E7%BB%8F%E6%A0%B8%E5%AE%9E%E8%BF%AA%E5%A3%AB%E5%B0%BC%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E9%9D%9E%E5%89%A7%E6%9C%AC",
           "hot": ""
         },
         {
-          "title": "白小纯 青稚",
-          "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%20%E9%9D%92%E7%A8%9A",
+          "title": "人类首次看见冥王星山脉",
+          "url": "https://s.weibo.com/weibo?q=%E4%BA%BA%E7%B1%BB%E9%A6%96%E6%AC%A1%E7%9C%8B%E8%A7%81%E5%86%A5%E7%8E%8B%E6%98%9F%E5%B1%B1%E8%84%89",
           "hot": ""
         },
         {
-          "title": "黎家盈出舱了",
-          "url": "https://s.weibo.com/weibo?q=%E9%BB%8E%E5%AE%B6%E7%9B%88%E5%87%BA%E8%88%B1%E4%BA%86",
+          "title": "拼多多6块钱的螺蛳粉如何卖出2亿袋",
+          "url": "https://s.weibo.com/weibo?q=%E6%8B%BC%E5%A4%9A%E5%A4%9A6%E5%9D%97%E9%92%B1%E7%9A%84%E8%9E%BA%E8%9B%B3%E7%B2%89%E5%A6%82%E4%BD%95%E5%8D%96%E5%87%BA2%E4%BA%BF%E8%A2%8B",
           "hot": ""
         },
         {
-          "title": "花2800万元建饮水工程却没水喝",
-          "url": "https://s.weibo.com/weibo?q=%E8%8A%B12800%E4%B8%87%E5%85%83%E5%BB%BA%E9%A5%AE%E6%B0%B4%E5%B7%A5%E7%A8%8B%E5%8D%B4%E6%B2%A1%E6%B0%B4%E5%96%9D",
+          "title": "王楚钦爆冲关文皓",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E9%92%A6%E7%88%86%E5%86%B2%E5%85%B3%E6%96%87%E7%9A%93",
           "hot": ""
         },
         {
-          "title": "中国男篮客场不敌黎巴嫩",
-          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%AE%A2%E5%9C%BA%E4%B8%8D%E6%95%8C%E9%BB%8E%E5%B7%B4%E5%AB%A9",
+          "title": "JKL去BLG传闻引热议",
+          "url": "https://s.weibo.com/weibo?q=JKL%E5%8E%BBBLG%E4%BC%A0%E9%97%BB%E5%BC%95%E7%83%AD%E8%AE%AE",
           "hot": ""
         },
         {
-          "title": "段宜恩手写信宣布结婚",
-          "url": "https://s.weibo.com/weibo?q=%E6%AE%B5%E5%AE%9C%E6%81%A9%E6%89%8B%E5%86%99%E4%BF%A1%E5%AE%A3%E5%B8%83%E7%BB%93%E5%A9%9A",
+          "title": "迪士尼 14万戒指",
+          "url": "https://s.weibo.com/weibo?q=%E8%BF%AA%E5%A3%AB%E5%B0%BC%2014%E4%B8%87%E6%88%92%E6%8C%87",
           "hot": ""
         },
         {
-          "title": "大叔谎称在跑车实际刷抖音",
-          "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E5%8F%94%E8%B0%8E%E7%A7%B0%E5%9C%A8%E8%B7%91%E8%BD%A6%E5%AE%9E%E9%99%85%E5%88%B7%E6%8A%96%E9%9F%B3",
+          "title": "王力宏李靓蕾互指对方不遵守裁定",
+          "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%9D%8E%E9%9D%93%E8%95%BE%E4%BA%92%E6%8C%87%E5%AF%B9%E6%96%B9%E4%B8%8D%E9%81%B5%E5%AE%88%E8%A3%81%E5%AE%9A",
           "hot": ""
         },
         {
-          "title": "巴铁航天员换船回地球",
-          "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E9%93%81%E8%88%AA%E5%A4%A9%E5%91%98%E6%8D%A2%E8%88%B9%E5%9B%9E%E5%9C%B0%E7%90%83",
+          "title": "袁记云饺4773家店仅19家直营",
+          "url": "https://s.weibo.com/weibo?q=%E8%A2%81%E8%AE%B0%E4%BA%91%E9%A5%BA4773%E5%AE%B6%E5%BA%97%E4%BB%8519%E5%AE%B6%E7%9B%B4%E8%90%A5",
           "hot": ""
         },
         {
-          "title": "厉娜怕自己影响何洁掉粉",
-          "url": "https://s.weibo.com/weibo?q=%E5%8E%89%E5%A8%9C%E6%80%95%E8%87%AA%E5%B7%B1%E5%BD%B1%E5%93%8D%E4%BD%95%E6%B4%81%E6%8E%89%E7%B2%89",
+          "title": "何炅 内娱12月最忙之人",
+          "url": "https://s.weibo.com/weibo?q=%E4%BD%95%E7%82%85%20%E5%86%85%E5%A8%B112%E6%9C%88%E6%9C%80%E5%BF%99%E4%B9%8B%E4%BA%BA",
           "hot": ""
         }
       ]
@@ -167,79 +90,79 @@
       "label": "抖音热榜",
       "items": [
         {
-          "title": "神舟二十三号返回任务圆满成功",
-          "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E4%BB%BB%E5%8A%A1%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F?type=general",
-          "hot": "1214.7万"
-        },
-        {
-          "title": "中国男篮加时不敌黎巴嫩",
-          "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%8A%A0%E6%97%B6%E4%B8%8D%E6%95%8C%E9%BB%8E%E5%B7%B4%E5%AB%A9?type=general",
-          "hot": "1210.3万"
-        },
-        {
-          "title": "长征六号丙遥三运载火箭发射成功",
-          "url": "https://www.douyin.com/search/%E9%95%BF%E5%BE%81%E5%85%AD%E5%8F%B7%E4%B8%99%E9%81%A5%E4%B8%89%E8%BF%90%E8%BD%BD%E7%81%AB%E7%AE%AD%E5%8F%91%E5%B0%84%E6%88%90%E5%8A%9F?type=general",
-          "hot": "1210.1万"
-        },
-        {
-          "title": "王楚钦孙颖莎2:1胜印度组合",
-          "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E5%AD%99%E9%A2%96%E8%8E%8E2%3A1%E8%83%9C%E5%8D%B0%E5%BA%A6%E7%BB%84%E5%90%88?type=general",
-          "hot": "1162.9万"
+          "title": "金正恩将访华",
+          "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E5%B0%86%E8%AE%BF%E5%8D%8E?type=general",
+          "hot": ""
         },
         {
           "title": "巴基斯坦航天员顺利出舱",
           "url": "https://www.douyin.com/search/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E8%88%AA%E5%A4%A9%E5%91%98%E9%A1%BA%E5%88%A9%E5%87%BA%E8%88%B1?type=general",
-          "hot": "1059.4万"
+          "hot": ""
         },
         {
-          "title": "贾冰冷面复刻",
-          "url": "https://www.douyin.com/search/%E8%B4%BE%E5%86%B0%E5%86%B7%E9%9D%A2%E5%A4%8D%E5%88%BB?type=general",
-          "hot": "1045万"
+          "title": "同奏长三角一体化澎湃的时代交响",
+          "url": "https://www.douyin.com/search/%E5%90%8C%E5%A5%8F%E9%95%BF%E4%B8%89%E8%A7%92%E4%B8%80%E4%BD%93%E5%8C%96%E6%BE%8E%E6%B9%83%E7%9A%84%E6%97%B6%E4%BB%A3%E4%BA%A4%E5%93%8D?type=general",
+          "hot": ""
         },
         {
-          "title": "感受都市御姐风穿搭",
-          "url": "https://www.douyin.com/search/%E6%84%9F%E5%8F%97%E9%83%BD%E5%B8%82%E5%BE%A1%E5%A7%90%E9%A3%8E%E7%A9%BF%E6%90%AD?type=general",
-          "hot": "913.7万"
+          "title": "神舟二十三号返回全记录",
+          "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E5%85%A8%E8%AE%B0%E5%BD%95?type=general",
+          "hot": ""
         },
         {
-          "title": "英超埃弗顿1:1利物浦",
-          "url": "https://www.douyin.com/search/%E8%8B%B1%E8%B6%85%E5%9F%83%E5%BC%97%E9%A1%BF1%3A1%E5%88%A9%E7%89%A9%E6%B5%A6?type=general",
-          "hot": "908.6万"
+          "title": "中国男篮致歉",
+          "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E8%87%B4%E6%AD%89?type=general",
+          "hot": ""
         },
         {
-          "title": "RSG夺得瑞典烽火世界杯冠军",
-          "url": "https://www.douyin.com/search/RSG%E5%A4%BA%E5%BE%97%E7%91%9E%E5%85%B8%E7%83%BD%E7%81%AB%E4%B8%96%E7%95%8C%E6%9D%AF%E5%86%A0%E5%86%9B?type=general",
-          "hot": "903万"
+          "title": "中国男篮加时不敌黎巴嫩",
+          "url": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%8A%A0%E6%97%B6%E4%B8%8D%E6%95%8C%E9%BB%8E%E5%B7%B4%E5%AB%A9?type=general",
+          "hot": ""
         },
         {
-          "title": "比玩捏捏更过瘾的是自己做捏捏",
-          "url": "https://www.douyin.com/search/%E6%AF%94%E7%8E%A9%E6%8D%8F%E6%8D%8F%E6%9B%B4%E8%BF%87%E7%98%BE%E7%9A%84%E6%98%AF%E8%87%AA%E5%B7%B1%E5%81%9A%E6%8D%8F%E6%8D%8F?type=general",
-          "hot": "877.3万"
+          "title": "桑托斯压哨上篮绝杀快船",
+          "url": "https://www.douyin.com/search/%E6%A1%91%E6%89%98%E6%96%AF%E5%8E%8B%E5%93%A8%E4%B8%8A%E7%AF%AE%E7%BB%9D%E6%9D%80%E5%BF%AB%E8%88%B9?type=general",
+          "hot": ""
         },
         {
-          "title": "秋冬基础款搭配公式",
-          "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%9F%BA%E7%A1%80%E6%AC%BE%E6%90%AD%E9%85%8D%E5%85%AC%E5%BC%8F?type=general",
-          "hot": "876.9万"
+          "title": "大宋舞王丝滑摇",
+          "url": "https://www.douyin.com/search/%E5%A4%A7%E5%AE%8B%E8%88%9E%E7%8E%8B%E4%B8%9D%E6%BB%91%E6%91%87?type=general",
+          "hot": ""
         },
         {
-          "title": "无声的回响大结局",
-          "url": "https://www.douyin.com/search/%E6%97%A0%E5%A3%B0%E7%9A%84%E5%9B%9E%E5%93%8D%E5%A4%A7%E7%BB%93%E5%B1%80?type=general",
-          "hot": "857万"
+          "title": "千年箜篌遇上跨国知音",
+          "url": "https://www.douyin.com/search/%E5%8D%83%E5%B9%B4%E7%AE%9C%E7%AF%8C%E9%81%87%E4%B8%8A%E8%B7%A8%E5%9B%BD%E7%9F%A5%E9%9F%B3?type=general",
+          "hot": ""
         },
         {
-          "title": "“氨糖”是治关节炎“神药”吗",
-          "url": "https://www.douyin.com/search/%E2%80%9C%E6%B0%A8%E7%B3%96%E2%80%9D%E6%98%AF%E6%B2%BB%E5%85%B3%E8%8A%82%E7%82%8E%E2%80%9C%E7%A5%9E%E8%8D%AF%E2%80%9D%E5%90%97?type=general",
-          "hot": "846.5万"
+          "title": "神舟二十三号返回任务圆满成功",
+          "url": "https://www.douyin.com/search/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E5%8F%B7%E8%BF%94%E5%9B%9E%E4%BB%BB%E5%8A%A1%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F?type=general",
+          "hot": ""
         },
         {
-          "title": "东北人上了火车就开席",
-          "url": "https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E4%BA%BA%E4%B8%8A%E4%BA%86%E7%81%AB%E8%BD%A6%E5%B0%B1%E5%BC%80%E5%B8%AD?type=general",
-          "hot": "845.4万"
+          "title": "贵州茅台回应张雪了",
+          "url": "https://www.douyin.com/search/%E8%B4%B5%E5%B7%9E%E8%8C%85%E5%8F%B0%E5%9B%9E%E5%BA%94%E5%BC%A0%E9%9B%AA%E4%BA%86?type=general",
+          "hot": ""
         },
         {
-          "title": "天赐杯表演赛太有活了",
-          "url": "https://www.douyin.com/search/%E5%A4%A9%E8%B5%90%E6%9D%AF%E8%A1%A8%E6%BC%94%E8%B5%9B%E5%A4%AA%E6%9C%89%E6%B4%BB%E4%BA%86?type=general",
-          "hot": "795.4万"
+          "title": "朝左边睡觉影响心脏吗",
+          "url": "https://www.douyin.com/search/%E6%9C%9D%E5%B7%A6%E8%BE%B9%E7%9D%A1%E8%A7%89%E5%BD%B1%E5%93%8D%E5%BF%83%E8%84%8F%E5%90%97?type=general",
+          "hot": ""
+        },
+        {
+          "title": "简约的秋冬韩系松弛风look",
+          "url": "https://www.douyin.com/search/%E7%AE%80%E7%BA%A6%E7%9A%84%E7%A7%8B%E5%86%AC%E9%9F%A9%E7%B3%BB%E6%9D%BE%E5%BC%9B%E9%A3%8Elook?type=general",
+          "hot": ""
+        },
+        {
+          "title": "孙志洋任武汉市委书记",
+          "url": "https://www.douyin.com/search/%E5%AD%99%E5%BF%97%E6%B4%8B%E4%BB%BB%E6%AD%A6%E6%B1%89%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0?type=general",
+          "hot": ""
+        },
+        {
+          "title": "阿森纳2:2曼城",
+          "url": "https://www.douyin.com/search/%E9%98%BF%E6%A3%AE%E7%BA%B32%3A2%E6%9B%BC%E5%9F%8E?type=general",
+          "hot": ""
         }
       ]
     },
@@ -247,78 +170,78 @@
       "label": "知乎热榜",
       "items": [
         {
-          "title": "男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权30分，周琦21+15，如何评价本场比赛？",
-          "url": "https://www.zhihu.com/question/2110493581592848260",
+          "title": "如何评价问界M9疑似使用圆线电机惹争议，而几万元比亚迪海鸥已经用上扁线，圆线和扁线两者有什么区别？",
+          "url": "https://www.zhihu.com/question/2109236976251621892",
           "hot": ""
         },
         {
-          "title": "如何评价刚播出的俄剧《斯大林》？",
-          "url": "https://www.zhihu.com/question/2109645263338054421",
+          "title": "阿斯麦 CEO 提出对华出售老一代设备保代差延缓中国自研，这一逻辑站得住脚吗？",
+          "url": "https://www.zhihu.com/question/2110045059974426625",
           "hot": ""
         },
         {
-          "title": "34 米人行横道绿灯仅 12 秒致残疾人过街身亡，暴露了背后哪些问题？如何确定更合理的行人通行时间？",
-          "url": "https://www.zhihu.com/question/2110294327440011837",
+          "title": "网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？",
+          "url": "https://www.zhihu.com/question/2109395585832858299",
           "hot": ""
         },
         {
-          "title": "大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？",
-          "url": "https://www.zhihu.com/question/2110074920109720252",
+          "title": "12月初全国多地将迎大回暖，湖北、湖南等地最高气温将超30℃，本轮回暖强度为何这么大？这正常吗？",
+          "url": "https://www.zhihu.com/question/2110102151867454603",
           "hot": ""
         },
         {
-          "title": "董路称从监控录像发掘万项，共投入 5800 万在足球小将项目，民间青训该如何平衡投入与产出？",
-          "url": "https://www.zhihu.com/question/2109463374316820029",
+          "title": "为什么古人相信水银、明矾、硫磺等物质可以炼出长生不老药？",
+          "url": "https://www.zhihu.com/question/314302015",
           "hot": ""
         },
         {
-          "title": "马斯克喊话拿稳SpaceX股票，称SpaceX市值有望达到全球经济100万倍，如何看待这个天文估值？",
-          "url": "https://www.zhihu.com/question/2110101769749636540",
+          "title": "韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？",
+          "url": "https://www.zhihu.com/question/2110293899809920117",
           "hot": ""
         },
         {
-          "title": "A股重要调整30日起实施，融资保证金比例下限从100%降低至80%，调整落地后将为市场带来哪些变量？",
-          "url": "https://www.zhihu.com/question/2110398274209145463",
+          "title": "长崎核爆资料馆启动把南京大屠杀改称「南京事件」，如何看待这一举动？",
+          "url": "https://www.zhihu.com/question/2110050858050311311",
           "hot": ""
         },
         {
-          "title": "国内影视行业持续面临「影视寒冬」，主要原因是什么？",
-          "url": "https://www.zhihu.com/question/2087908973966116312",
+          "title": "AI 是不是让大家智力平权了？",
+          "url": "https://www.zhihu.com/question/2099445636198409251",
           "hot": ""
         },
         {
-          "title": "如何看待蔚来李斌称「速成车」标签是对中国智能电动汽车产业这么多年创新的污名化？这一争议的本质是什么？",
-          "url": "https://www.zhihu.com/question/2109699944902926920",
+          "title": "博主感慨香港餐饮冷清到令人唏嘘，直言现在澳门比香港餐饮做得好，这是香港餐饮普遍现状吗？破局点在哪？",
+          "url": "https://www.zhihu.com/question/2110438963974334121",
           "hot": ""
         },
         {
-          "title": "如何评价《潜伏》里的谢若林？",
-          "url": "https://www.zhihu.com/question/31000436",
+          "title": "‌河南洛宁投资2800万建饮水工程，完工却没水喝，湖南新化也有类似情况，两地成立调查组，具体情况如何？",
+          "url": "https://www.zhihu.com/question/2110667449498428765",
           "hot": ""
         },
         {
-          "title": "网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？",
-          "url": "https://www.zhihu.com/question/2110002548840949463",
+          "title": "为什么赛博朋克2077的非洲成为了发达地区？",
+          "url": "https://www.zhihu.com/question/2109757768488034725",
           "hot": ""
         },
         {
-          "title": "江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？",
-          "url": "https://www.zhihu.com/question/2109645395240431801",
+          "title": "如何看待电视剧《两京十五日》播出后，朱亚文版的朱瞻基火了？",
+          "url": "https://www.zhihu.com/question/2109578734303037434",
           "hot": ""
         },
         {
-          "title": "胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？",
-          "url": "https://www.zhihu.com/question/2109975774170014529",
+          "title": "国务院国资委要求央企对产能过剩低价竞争板块坚决合并精简，这类整合落地需重点关注哪些问题？",
+          "url": "https://www.zhihu.com/question/2109674559091762664",
           "hot": ""
         },
         {
-          "title": "普通家庭，补课费一节课45分钟440元。孩子初一，英语满分140考了50分，要不要给她补课呢？",
-          "url": "https://www.zhihu.com/question/2009985995186148247",
+          "title": "法国正式陷入经济衰退，2026年第三季度GDP下降0.2%，主要原因是什么，有无复苏希望？",
+          "url": "https://www.zhihu.com/question/2110024884151755967",
           "hot": ""
         },
         {
-          "title": "给表妹介绍工作，试用期被辞退，还有出路吗？",
-          "url": "https://www.zhihu.com/question/2104592794912404591",
+          "title": "怎么看搜狐张朝阳再表示「有点庆幸搜狐没做大模型，这个钱是烧不完的」？对搜狐而言不入局大模型是好选择吗？",
+          "url": "https://www.zhihu.com/question/2110361214081618275",
           "hot": ""
         }
       ]
@@ -407,74 +330,74 @@
       "label": "深圳本地",
       "items": [
         {
-          "title": "APEC前夕 传深圳90后市民致川普公开信：别与独裁者共谋(图)",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2fwww.secretchina.com%2fnews%2fgb%2f2026%2f11%2f16%2f1107534.html&c=10488144793319637834&mkt=en-us",
+          "title": "“想要一个深圳”背后的创新之道（人民时评）",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fnews%2fother%2f%25E6%2583%25B3%25E8%25A6%2581%25E4%25B8%2580%25E4%25B8%25AA%25E6%25B7%25B1%25E5%259C%25B3-%25E8%2583%258C%25E5%2590%258E%25E7%259A%2584%25E5%2588%259B%25E6%2596%25B0%25E4%25B9%258B%25E9%2581%2593-%25E4%25BA%25BA%25E6%25B0%2591%25E6%2597%25B6%25E8%25AF%2584%2far-AA2iv9dP&c=12667292053462984192&mkt=en-us",
           "hot": "",
           "source": "本地新闻"
         },
         {
-          "title": "人民日报头版推出重点报道：“合作是深圳的力量之源”",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34590284&c=12323362136314307418&mkt=en-us",
+          "title": "中外创客在华强北踏准“深圳周期”",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2fwww.news.cn%2f20261130%2f46fe8a7bf5944f7c84779bb438822c89%2fc.html&c=12344756003268821911&mkt=en-us",
           "hot": "",
           "source": "本地新闻"
         },
         {
           "title": "明年扎堆首飞!火箭与卫星企业密集落子，深圳何以受青睐?",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E5%25A4%25AA%25E7%25A9%25BA%25E6%258E%25A2%25E7%25B4%25A2%2f%25E6%2598%258E%25E5%25B9%25B4%25E6%2589%258E%25E5%25A0%2586%25E9%25A6%2596%25E9%25A3%259E-%25E7%2581%25AB%25E7%25AE%25AD%25E4%25B8%258E%25E5%258D%25AB%25E6%2598%259F%25E4%25BC%2581%25E4%25B8%259A%25E5%25AF%2586%25E9%259B%2586%25E8%2590%25BD%25E5%25AD%2590-%25E6%25B7%25B1%25E5%259C%25B3%25E4%25BD%2595%25E4%25BB%25A5%25E5%258F%2597%25E9%259D%2592%25E7%259D%2590%2far-AA2imTeO&c=17587951070058977812&mkt=en-us",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E5%25A4%25AA%25E7%25A9%25BA%25E6%258E%25A2%25E7%25B4%25A2%2f%25E6%2598%258E%25E5%25B9%25B4%25E6%2589%258E%25E5%25A0%2586%25E9%25A6%2596%25E9%25A3%259E-%25E7%2581%25AB%25E7%25AE%25AD%25E4%25B8%258E%25E5%258D%25AB%25E6%2598%259F%25E4%25BC%2581%25E4%25B8%259A%25E5%25AF%2586%25E9%259B%2586%25E8%2590%25BD%25E5%25AD%2590-%25E6%25B7%25B1%25E5%259C%25B3%25E4%25BD%2595%25E4%25BB%25A5%25E5%258F%2597%25E9%259D%2592%25E7%259D%2590%2far-AA2imTeO&c=17587951070058977812&mkt=en-us",
           "hot": "",
           "source": "本地新闻"
         },
         {
-          "title": "深圳市民又将习近平及APEC主办方提告北京法院(图)",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2fwww.secretchina.com%2fnews%2fgb%2f2026%2f11%2f20%2f1107719.html&c=9762041114041884965&mkt=en-us",
+          "title": "深圳南山：厚植科创沃土 创新自在生长",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=http%3a%2f%2fcity.ce.cn%2fxx%2f202611%2ft20261130_3313748.shtml&c=5588052160170274822&mkt=en-us",
+          "hot": "",
+          "source": "本地新闻"
+        },
+        {
+          "title": "APEC前夕 传深圳90后市民致川普公开信：别与独裁者共谋(图)",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2fwww.secretchina.com%2fnews%2fgb%2f2026%2f11%2f16%2f1107534.html&c=10488144793319637834&mkt=en-us",
+          "hot": "",
+          "source": "本地新闻"
+        },
+        {
+          "title": "深圳精准护航APEC会议即时配送保障工作",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2ffinance.sina.com.cn%2fwm%2f2026-11-30%2fdoc-inkapira3488481.shtml&c=9223247983259990276&mkt=en-us",
+          "hot": "",
+          "source": "本地新闻"
+        },
+        {
+          "title": "人民日报头版推出重点报道：“合作是深圳的力量之源”",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2fwww.thepaper.cn%2fnewsDetail_forward_34590284&c=12323362136314307418&mkt=en-us",
+          "hot": "",
+          "source": "本地新闻"
+        },
+        {
+          "title": "深圳拟立法规范预付式经营，设7天冷静期和5000元上限",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fmoney%2f%25E7%25BB%258F%25E6%25B5%258E%2f%25E6%25B7%25B1%25E5%259C%25B3%25E6%258B%259F%25E7%25AB%258B%25E6%25B3%2595%25E8%25A7%2584%25E8%258C%2583%25E9%25A2%2584%25E4%25BB%2598%25E5%25BC%258F%25E7%25BB%258F%25E8%2590%25A5-%25E8%25AE%25BE7%25E5%25A4%25A9%25E5%2586%25B7%25E9%259D%2599%25E6%259C%259F%25E5%2592%258C5000%25E5%2585%2583%25E4%25B8%258A%25E9%2599%2590%2far-AA2imvPk&c=2607324034574859028&mkt=en-us",
           "hot": "",
           "source": "本地新闻"
         },
         {
           "title": "深圳还得努力，还有30个国家GDP比你高",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611193935018554.html&c=12122890455343831220&mkt=en-us",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611193935018554.html&c=12122890455343831220&mkt=en-us",
+          "hot": "",
+          "source": "本地新闻"
+        },
+        {
+          "title": "深圳市民又将习近平及APEC主办方提告北京法院(图)",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2fwww.secretchina.com%2fnews%2fgb%2f2026%2f11%2f20%2f1107719.html&c=9762041114041884965&mkt=en-us",
           "hot": "",
           "source": "本地新闻"
         },
         {
           "title": "深圳又一地标全新亮相！“梁王组合”要来！",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20241113A042XY00&c=1628238225509204239&mkt=en-us",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20241113A042XY00&c=1628238225509204239&mkt=en-us",
           "hot": "",
           "source": "本地新闻"
         },
         {
-          "title": "深圳发布十大人工智能集聚区 加快打造中国软件名城和人工智能先锋城市",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2fwww.sznews.com%2fnews%2fcontent%2f2024-08%2f14%2fcontent_31147893.htm&c=6736643367714377344&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "火箭与卫星企业缘何密集落子深圳?",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E5%25A4%25AA%25E7%25A9%25BA%25E6%258E%25A2%25E7%25B4%25A2%2f%25E7%2581%25AB%25E7%25AE%25AD%25E4%25B8%258E%25E5%258D%25AB%25E6%2598%259F%25E4%25BC%2581%25E4%25B8%259A%25E7%25BC%2598%25E4%25BD%2595%25E5%25AF%2586%25E9%259B%2586%25E8%2590%25BD%25E5%25AD%2590%25E6%25B7%25B1%25E5%259C%25B3%2far-AA2irPgS&c=334143966754950746&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "深圳“特习会”落幕 分析：美中关系表面稳定，私下较劲激烈",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2fwww.voachinese.com%2fa%2ftrump-xi-meeting-in-shenzhen-china-20261119%2f8225474.html&c=18087622047034761601&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "特朗普又连发深圳APEC照片，网友：深圳的后劲太大了",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261128A0F75Z00&c=15371839576820380538&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "有买家花3亿元一次性买两套！深圳一豪宅项目公寓热销，市场呈现两极分化格局",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611243938021881.html&c=15009223001928438191&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "台风过境，深圳停摆的26小时",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2cd54498490e618cc7881669b&url=https%3a%2f%2ffinance.sina.com.cn%2ftech%2froll%2f2025-09-25%2fdoc-infrtpuk1031393.shtml&c=217331838627366481&mkt=en-us",
+          "title": "具身智能黑客松深圳站举行 48小时挑战近150项任务",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d6156fa584c0cb68a20681c7d018d&url=https%3a%2f%2fsz.people.com.cn%2fn2%2f2026%2f1130%2fc202846-41765543.html&c=1268987095486035046&mkt=en-us",
           "hot": "",
           "source": "本地新闻"
         }
@@ -483,74 +406,7 @@
     },
     "chengdu": {
       "label": "成都本地",
-      "items": [
-        {
-          "title": "成都混团世界杯开赛 国际乒联主席谈赛制发展与赛事前景",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108027713_121443915&c=10243679667301702870&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "3天秋假撬动20倍消费！这届家长把“隔壁省”挤爆了，成都飞云南澜沧机票预订量增长14倍",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8182616&c=5278100374663357740&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "成都人的冬日浪漫：阳光一到，全员开启晒背“向日葵模式”",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2fcbgc.scol.com.cn%2fnews%2f8179000&c=1501296819735182815&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "2024成都年度经济热词｜成都造——“爆款”不断，聚“新”成势",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20241225A09KRP00&c=10511230341660656725&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "成都混团分组抽签结果发布! 国乒深陷5大强队包围，日本获养生签",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2fwww.msn.com%2fzh-cn%2fsports%2fsoccer%2f%25E6%2588%2590%25E9%2583%25BD%25E6%25B7%25B7%25E5%259B%25A2%25E5%2588%2586%25E7%25BB%2584%25E6%258A%25BD%25E7%25AD%25BE%25E7%25BB%2593%25E6%259E%259C%25E5%258F%2591%25E5%25B8%2583-%25E5%259B%25BD%25E4%25B9%2592%25E6%25B7%25B1%25E9%2599%25B75%25E5%25A4%25A7%25E5%25BC%25BA%25E9%2598%259F%25E5%258C%2585%25E5%259B%25B4-%25E6%2597%25A5%25E6%259C%25AC%25E8%258E%25B7%25E5%2585%25BB%25E7%2594%259F%25E7%25AD%25BE%2far-AA2ipOyQ&c=15729350896301966421&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "《成都通览》：清末成都的「源代码」",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20251219A07X8X00&c=11829234265400192610&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "解码成都“十五五”城市发展定位 | 城市研究社",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2025-12-10%2fdoc-inhahhpr0220310.shtml&c=951702530127989851&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "亚太“数智枢纽”，为什么是成都？",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611283942406698.html&c=4393493362476793906&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "28000元/平方米！成都起拍楼面价最贵宅地出让，金茂逾23亿元落子金融城",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611133930637788.html&c=8111541711127400904&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "瞄准3万亿元，成都亮出关键“筹码”",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-01-29%2fdoc-inhiyrwi1029952.shtml&c=15972920333067413211&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        },
-        {
-          "title": "成都市金牛区2026年就业创业大赛收官",
-          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc1c2d41b41e0939f203b6f05061e&url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fmoney%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%2588%2590%25E9%2583%25BD%25E5%25B8%2582%25E9%2587%2591%25E7%2589%259B%25E5%258C%25BA2026%25E5%25B9%25B4%25E5%25B0%25B1%25E4%25B8%259A%25E5%2588%259B%25E4%25B8%259A%25E5%25A4%25A7%25E8%25B5%259B%25E6%2594%25B6%25E5%25AE%2598%2far-AA2iuFdA&c=4660394163149377894&mkt=en-us",
-          "hot": "",
-          "source": "本地新闻"
-        }
-      ],
+      "items": [],
       "keyfree": true
     }
   }
